@@ -1,0 +1,8 @@
+{
+  "name": "Classroom Valentine Cards Sheet Generator",
+  "description": "Create and print 100% vector multi-up classroom Valentine card sheets with auto-filled classmate names, fun puns, dashed trim lines, and Free/Pro themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
